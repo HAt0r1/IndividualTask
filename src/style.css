@@ -1,0 +1,21 @@
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: inherit;
+}
+
+a {
+  color: currentColor;
+  list-style-type: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
