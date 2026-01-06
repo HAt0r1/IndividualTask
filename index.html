@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Figma Land</title>
+  </head>
+  <body>
+    <!-- Повинен бути background на header & hero sections. 
+       Або в header реалізувати 2 контейнера: один для header, інший для hero section.
+       Або зробити 2 окремі секції для header та hero section і вже через background-position розмістити саме зображення.
+     -->
+    <header>
+      <!-- Можна зробити навігацію 2 дочірнім елементом для секції, але для desktop слід у css додати властивість order для зміни порядку -->
+      <section class="header-section">
+        <nav>
+          <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">Product</a></li>
+            <li><a href="">Pricing</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Contact</a></li>
+          </ul>
+        </nav>
+        <!-- Додаткові елементи можна реалізувати через псевдоелементи -->
+        <h1>Figma Land</h1>
+        <!-- Кнопка буде скриватися на desktop. Для неї буде використана svg-іконка зі спрайту-->
+        <button type="submit">
+          <svg>
+            <use></use>
+          </svg>
+        </button>
+        <ul class="header-socials-list">
+          <li>
+            <a href="">
+              <svg>
+                <use></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="">
+              <svg>
+                <use></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="">
+              <svg>
+                <use></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section class="hero-section">
+        <article class="hero-section-info">
+          <h2>The best products start with Figma</h2>
+          <h4>Most calendars are designed for teams</h4>
+        </article>
+        <button type="button">Try for</button>
+      </section>
+    </header>
+    <main>
+      <section class="features-section">
+        <article class="feture-section-info">
+          <h2>Features</h2>
+          <h4>Most calendars are designed for teams</h4>
+        </article>
+        <video src=""></video>
+        <ul class="feature-section-list">
+          <li>
+            <div class="feature-section-item-img-container">
+              <img src="" alt="">
+            </div>
+            <h3>OpenType features Variable fonts</h3>
+            <p>Slate helps you see how many more days you need to work to reach your financial goal.</p>
+          </li>
+          <li>
+            <div class="feature-section-item-img-container">
+              <img src="" alt="">
+            </div>
+            <h3>Design with real data</h3>
+            <p>Slate helps you see how many more days you need to work to reach your financial goal</p>
+          </li>
+          <li>
+            <div class="feature-section-item-img-container">
+              <img src="" alt="">
+            </div>
+            <h3>Fastest way to take action</h3>
+            <p>Slate helps you see how many more days you need to work to reach your financial goal</p>
+          </li>
+        </ul>
+      </section>
+      <section class="organize-section">
+        <div class="organize-section-info-container">
+          <article class="organize-section-info">
+            <h2>Fastest way to organize </h2>
+            <h4>Most calendars are designed for teams. </h4>
+          </article>
+          <button type="button">Try for free</button>
+        </div>
+        <div class="organize-section-img-container"></div>
+      </section>
+      <section class="newslatter-section">
+        <aside class="newslatter-section-info-container">
+          <h3>At your fingertips</h3>
+          <h2>Newsletter</h2>
+          <h4>Most calendars are designed for teams.Slate is designed for freelancers</h4>
+        </aside>
+        <div class="newslatter-section-img-container">
+          <img src="" alt="">
+        </div>
+        <div class="newslatter-section-form-container">
+          <h3>Subscribe to our Newsletter</h3>
+          <p>Available exclusivery on Figmaland</p>
+          <form class="newslatter-section-form" action="">
+            <input type="email" name="email" placeholder="Your email" />
+            <!-- Default значення атрибуту type у елемента button submit -->
+            <button>Subscribe</button>
+          </form>
+        </div>
+      </section>
+      <section class="partners-section">
+        <aside class="partners-section-info">
+          <h2>Partners</h2>
+          <h4>Most calendars are designed for teams. Slate is designed for freelancers</h4>
+        </aside>
+        <ul class="partners-section-list">
+          <li>
+            <figure class="partners-section-img-container">
+              <figcaption>Client Name</figcaption>
+              <img src="" alt="">
+            </figure>
+          </li>
+          <li>
+            <figure class="partners-section-img-container">
+              <figcaption>Client Name</figcaption>
+              <img src="" alt="">
+            </figure>
+          </li>
+          <li>
+            <figure class="partners-section-img-container">
+              <figcaption>Client Name</figcaption>
+              <img src="" alt="">
+            </figure>
+          </li>
+        </ul>
+        <button>Try for free</button>
+      </section>
+      <section class="testimonials-section">
+        <h2>Testimonials</h2>
+        <ul class="testimonials-section-list">
+          <li>
+            <div class="testimonials-section-img-container">
+              <img src="" alt="">
+            </div>
+            <!-- на мою думку треба вставити aside, бо це коментар -->
+            <aside>
+              <h4>Most calendars are designed for teams. Slate is designed for freelancers who want a simple way to plan their schedule.</h4>
+            </aside>
+            <div class="testimonial-section-user-container">
+              <div class="testimonial-section-user-img-container">
+                <img src="" alt="">
+              </div>
+              <article class="testimonial-section-user-info-container">
+                <h6>Organize across</h6>
+                <p>UI Designer</p>
+              </article>
+            </div>
+          </li>
+        </ul>
+        <button type="button">More testimonials</button>
+      </section>
+      <section class="pricing-section">
+        <article class="pricing-section-info-container">
+          <h2>Pricing</h2>
+          <h4>Most calendars are designed for teams.</h4>
+        </article>
+        <ul class="pricing-section-info-list">
+          <li>
+            <article class="pricing-section-info-item-plan-container">
+              <h3>Free</h3>
+              <h6>Organize across allapps by hand</h6>
+            </article>
+            <div class="pricing-section-info-item-price-container">
+              <h1>0</h1>
+              <div class="pricing-section-info-item-price-info-container">
+                <h3>$</h3>
+                <p>Per month</p>
+              </div>
+            </div>
+            <ul class="pricing-section-info-item-price-list">
+              <li>
+                <p>Pricing Feature</p>
+              </li>
+              <li>
+                <p>Pricing Feature</p>
+              </li>
+              <li>
+                <p>Pricing Feature</p>
+              </li>
+              <li>
+                <p>Pricing Feature</p>
+              </li>
+              <li>
+                <p>Pricing Feature</p>
+              </li>
+            </ul>
+            <button type="button">Order now</button>
+          </li>
+          <li>
+            <article class="pricing-section-info-item-plan-container">
+              <h3>Standart</h3>
+              <h6>Organize across allapps by hand</h6>
+            </article>
+            <div class="pricing-section-info-item-price-container">
+              <h1>10</h1>
+              <div class="pricing-section-info-item-price-info-container">
+                <h3>$</h3>
+                <p>Per month</p>
+              </div>
+            </div>
+            <ul class="pricing-section-info-item-price-list">
+              <li>
+                <p>Pricing Feature</p>
+              </li>
+              <li>
+                <p>Pricing Feature</p>
+              </li>
+              <li>
+                <p>Pricing Feature</p>
+              </li>
+              <li>
+                <p>Pricing Feature</p>
+              </li>
+              <li>
+                <p>Pricing Feature</p>
+              </li>
+            </ul>
+            <button type="button">Order now</button>
+          </li>
+          <li>
+            <article class="pricing-section-info-item-plan-container">
+              <h3>Business</h3>
+              <h6>Organize across allapps by hand</h6>
+            </article>
+            <div class="pricing-section-info-item-price-container">
+              <h1>99</h1>
+              <div class="pricing-section-info-item-price-info-container">
+                <h3>$</h3>
+                <p>Per month</p>
+              </div>
+            </div>
+            <ul class="pricing-section-info-item-price-list">
+              <li>
+                <p>Pricing Feature</p>
+              </li>
+              <li>
+                <p>Pricing Feature</p>
+              </li>
+              <li>
+                <p>Pricing Feature</p>
+              </li>
+              <li>
+                <p>Pricing Feature</p>
+              </li>
+              <li>
+                <p>Pricing Feature</p>
+              </li>
+            </ul>
+            <button type="button">Order now</button></li>
+        </ul>
+      </section>
+      <section class="contact-section">
+        <article class="contact-section-info-container">
+          <h2>Contact Us</h2>
+          <h4>Most calendars are designed for teams.</h4>
+        </article>
+        <ul class="contact-section-socials-list">
+          <li>
+            <a href="">
+              <svg>
+                <use></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="">
+              <svg>
+                <use></use>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="">
+              <svg>
+                <use></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+        <address class="contact-section-address-container">
+          <ul class="contact-section-address-list">
+            <li>
+              <div class="contact-section-address-item-svg-container">
+                <svg>
+                  <use></use>
+                </svg>
+              </div>
+              <h6>6386 Spring St undefined Anchorage, Georgia 12473 United States</h6>
+            </li>
+            <li>
+              <div class="contact-section-address-item-svg-container">
+                <svg>
+                  <use></use>
+                </svg>
+              </div>
+              <h6>(843) 555-0130</h6>
+            </li>
+            <li>
+              <div class="contact-section-address-item-svg-container">
+                <svg>
+                  <use></use>
+                </svg>
+              </div>
+              <h6>willie.jennings@example.com</h6>
+            </li>
+          </ul>
+        </address>
+        <form class="contact-section-form-container">
+          <h3>Contact Us</h3>
+          <input type="text" name="name" placeholder="Your Name">
+          <input type="email" name="email" placeholder="Your Email">
+          <textarea name="message" placeholder="Your Message"></textarea>
+          <button>Send</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <ul class="footer-section-characters-list">
+        <li>
+          <h3>Annette Steward</h3>
+          <ul class="footer-section-character-list-sublist">
+            <li>
+              <p>Jennie Cooper</p>
+            </li>
+            <li>
+              <p>Julie Henry</p>
+            </li>
+            <li>
+              <p>Johnny Murphy</p>
+            </li>
+            <li>
+              <p>Gregory Mccoy</p>
+            </li>
+            <li>
+              <p>Marvin Mckinney</p>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h3>Annette Steward</h3>
+          <ul class="footer-section-character-list-sublist">
+            <li>
+              <p>Jennie Cooper</p>
+            </li>
+            <li>
+              <p>Julie Henry</p>
+            </li>
+            <li>
+              <p>Johnny Murphy</p>
+            </li>
+            <li>
+              <p>Gregory Mccoy</p>
+            </li>
+            <li>
+              <p>Marvin Mckinney</p>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <h3>Annette Steward</h3>
+          <ul class="footer-section-character-list-sublist">
+            <li>
+              <p>Jennie Cooper</p>
+            </li>
+            <li>
+              <p>Julie Henry</p>
+            </li>
+            <li>
+              <p>Johnny Murphy</p>
+            </li>
+            <li>
+              <p>Gregory Mccoy</p>
+            </li>
+            <li>
+              <p>Marvin Mckinney</p>
+            </li>
+          </ul>
+        </li>
+      </ul>
+      <address class="footer-section-address-container">
+        <ul class="footer-section-address-list">
+          <li>
+            <div class="footer-section-address-item-img-container">
+              <svg>
+                <use></use>
+              </svg>
+            </div>
+            <p>7480 Mockingbird Hill</p>
+          </li>
+          <li>
+            <div class="footer-section-address-item-img-container">
+              <svg>
+                <use></use>
+              </svg>
+            </div>
+            <p>(239) 555-0108</p>
+          </li>
+        </ul>
+      </address>
+      <ul class="footer-section-socials-list">
+        <li>
+          <svg>
+            <use></use>
+          </svg>
+        </li>
+        <li>
+          <svg>
+            <use></use>
+          </svg>
+        </li>
+        <li>
+          <svg>
+            <use></use>
+          </svg>
+        </li>
+      </ul>
+    </footer>
+  </body>
+</html>
