@@ -15,11 +15,11 @@
       <section class="header-section">
         <nav>
           <ul>
-            <li><a href="">Home</a></li>
-            <li><a href="">Product</a></li>
-            <li><a href="">Pricing</a></li>
-            <li><a href="">About</a></li>
-            <li><a href="">Contact</a></li>
+            <li><a href="/home">Home</a></li>
+            <li><a href="/product">Product</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
           </ul>
         </nav>
         <!-- Додаткові елементи можна реалізувати через псевдоелементи -->
@@ -27,28 +27,28 @@
         <!-- Кнопка буде скриватися на desktop. Для неї буде використана svg-іконка зі спрайту-->
         <button type="submit">
           <svg>
-            <use></use>
+            <use href="public/symbol-defs.svg#icon-menu"></use>
           </svg>
         </button>
         <ul class="header-socials-list">
           <li>
             <a href="">
               <svg>
-                <use></use>
+                <use href="public/symbol-defs.svg#icon-twitter"></use>
               </svg>
             </a>
           </li>
           <li>
             <a href="">
               <svg>
-                <use></use>
+                <use href="public/symbol-defs.svg#icon-facebook"></use>
               </svg>
             </a>
           </li>
           <li>
             <a href="">
               <svg>
-                <use></use>
+                <use href="public/symbol-defs.svg#icon-linkedin"></use>
               </svg>
             </a>
           </li>
@@ -72,21 +72,27 @@
         <ul class="feature-section-list">
           <li>
             <div class="feature-section-item-img-container">
-              <img src="" alt="">
+              <svg>
+                <use href="public/symbol-defs.svg#icon-font"></use>
+              </svg>
             </div>
             <h3>OpenType features Variable fonts</h3>
             <p>Slate helps you see how many more days you need to work to reach your financial goal.</p>
           </li>
           <li>
             <div class="feature-section-item-img-container">
-              <img src="" alt="">
+              <svg>
+                <use href="public/symbol-defs.svg#icon-data"></use>
+              </svg>
             </div>
             <h3>Design with real data</h3>
             <p>Slate helps you see how many more days you need to work to reach your financial goal</p>
           </li>
           <li>
             <div class="feature-section-item-img-container">
-              <img src="" alt="">
+              <svg>
+                <use href="public/symbol-defs.svg#icon-action"></use>
+              </svg>
             </div>
             <h3>Fastest way to take action</h3>
             <p>Slate helps you see how many more days you need to work to reach your financial goal</p>
@@ -101,7 +107,9 @@
           </article>
           <button type="button">Try for free</button>
         </div>
-        <div class="organize-section-img-container"></div>
+        <div class="organize-section-img-container">
+          <img src="src/img/macbook.png" alt="macbook">
+        </div>
       </section>
       <section class="newslatter-section">
         <aside class="newslatter-section-info-container">
@@ -110,7 +118,7 @@
           <h4>Most calendars are designed for teams.Slate is designed for freelancers</h4>
         </aside>
         <div class="newslatter-section-img-container">
-          <img src="" alt="">
+          <img src="src/img/userletter.png" alt="Userletter">
         </div>
         <div class="newslatter-section-form-container">
           <h3>Subscribe to our Newsletter</h3>
@@ -131,19 +139,19 @@
           <li>
             <figure class="partners-section-img-container">
               <figcaption>Client Name</figcaption>
-              <img src="" alt="">
+              <img src="src/img/google.png" alt="Google Logo">
             </figure>
           </li>
           <li>
             <figure class="partners-section-img-container">
               <figcaption>Client Name</figcaption>
-              <img src="" alt="">
+              <img src="src/img/amazon.png" alt="Amazon Logo">
             </figure>
           </li>
           <li>
             <figure class="partners-section-img-container">
               <figcaption>Client Name</figcaption>
-              <img src="" alt="">
+              <img src="src/img/microsoft.png" alt="Microsoft Logo">
             </figure>
           </li>
         </ul>
@@ -154,7 +162,7 @@
         <ul class="testimonials-section-list">
           <li>
             <div class="testimonials-section-img-container">
-              <img src="" alt="">
+              <img src="src/img/ibm.png" alt="IBM Logo">
             </div>
             <!-- на мою думку треба вставити aside, бо це коментар -->
             <aside>
@@ -162,7 +170,7 @@
             </aside>
             <div class="testimonial-section-user-container">
               <div class="testimonial-section-user-img-container">
-                <img src="" alt="">
+                <img src="src/img/user.png" alt="User">
               </div>
               <article class="testimonial-section-user-info-container">
                 <h6>Organize across</h6>
@@ -282,21 +290,21 @@
           <li>
             <a href="">
               <svg>
-                <use></use>
+                <use href="public/symbol-defs.svg#icon-twitter"></use>
               </svg>
             </a>
           </li>
           <li>
             <a href="">
               <svg>
-                <use></use>
+                <use href="public/symbol-defs.svg#icon-facebook"></use>
               </svg>
             </a>
           </li>
           <li>
             <a href="">
               <svg>
-                <use></use>
+                <use href="public/symbol-defs.svg#icon-linkedin"></use>
               </svg>
             </a>
           </li>
@@ -306,7 +314,7 @@
             <li>
               <div class="contact-section-address-item-svg-container">
                 <svg>
-                  <use></use>
+                  <use href="public/symbol-defs.svg#icon-tag"></use>
                 </svg>
               </div>
               <h6>6386 Spring St undefined Anchorage, Georgia 12473 United States</h6>
@@ -314,7 +322,7 @@
             <li>
               <div class="contact-section-address-item-svg-container">
                 <svg>
-                  <use></use>
+                  <use href="public/symbol-defs.svg#icon-phone"></use>
                 </svg>
               </div>
               <h6>(843) 555-0130</h6>
@@ -322,7 +330,7 @@
             <li>
               <div class="contact-section-address-item-svg-container">
                 <svg>
-                  <use></use>
+                  <use href="public/symbol-defs.svg#icon-mail"></use>
                 </svg>
               </div>
               <h6>willie.jennings@example.com</h6>
@@ -406,7 +414,7 @@
           <li>
             <div class="footer-section-address-item-img-container">
               <svg>
-                <use></use>
+                <use href="public/symbol-defs.svg#icon-tag"></use>
               </svg>
             </div>
             <p>7480 Mockingbird Hill</p>
@@ -414,7 +422,7 @@
           <li>
             <div class="footer-section-address-item-img-container">
               <svg>
-                <use></use>
+                <use href="public/symbol-defs.svg#icon-phone"></use>
               </svg>
             </div>
             <p>(239) 555-0108</p>
@@ -424,20 +432,21 @@
       <ul class="footer-section-socials-list">
         <li>
           <svg>
-            <use></use>
+            <use href="public/symbol-defs.svg#icon-twitter"></use>
           </svg>
         </li>
         <li>
           <svg>
-            <use></use>
+            <use href="public/symbol-defs.svg#icon-facebook"></use>
           </svg>
         </li>
         <li>
           <svg>
-            <use></use>
+            <use href="public/symbol-defs.svg#icon-linkedin"></use>
           </svg>
         </li>
       </ul>
     </footer>
+    <script type="module" src="src/main.js"></script>
   </body>
 </html>
