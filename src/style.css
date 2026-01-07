@@ -11,8 +11,10 @@ html {
 }
 
 a {
+  text-decoration: none;
   color: currentColor;
-  list-style-type: none;
+  font-style: normal;
+  list-style: none;
 }
 
 img {
